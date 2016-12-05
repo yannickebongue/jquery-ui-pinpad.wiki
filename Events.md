@@ -11,6 +11,8 @@ Type: [Object](http://api.jquery.com/Types/#Object)
 
 _Note: The `ui` object is empty but included for consistency with other events._
 
+***
+
 ### `change( event, ui )`
 
 _**Type**: `pinpadchange`_
@@ -23,6 +25,8 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 Type: [Object](http://api.jquery.com/Types/#Object)
 
 _Note: The `ui` object is empty but included for consistency with other events._
+
+***
 
 ### `close( event, ui )`
 
@@ -37,6 +41,8 @@ Type: [Object](http://api.jquery.com/Types/#Object)
 
 _Note: The `ui` object is empty but included for consistency with other events._
 
+***
+
 ### `confirm( event, ui )`
 
 _**Type**: `pinpadconfirm`_
@@ -49,6 +55,8 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 Type: [Object](http://api.jquery.com/Types/#Object)
 
 _Note: The `ui` object is empty but included for consistency with other events._
+
+***
 
 ### `create( event, ui )`
 
@@ -64,6 +72,8 @@ Type: [Object](http://api.jquery.com/Types/#Object)
     Type: [Object](http://api.jquery.com/Types/#Object)  
     The options hash of this pinpad.
 
+***
+
 ### `keypress( event, ui )`
 
 _**Type**: `pinpadkeypress`_
@@ -77,6 +87,8 @@ Type: [Object](http://api.jquery.com/Types/#Object)
     * keyCode  
     Type: [Number](http://api.jquery.com/Types/#Number)  
     The key code value of the pressed key.
+
+***
 
 ### `open( event, ui )`
 
