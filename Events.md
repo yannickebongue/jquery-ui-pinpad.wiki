@@ -9,7 +9,7 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
 
-_Note: The ui object is empty but included for consistency with other events._
+_Note: The `ui` object is empty but included for consistency with other events._
 
 ### `change( event, ui )`
 
@@ -22,7 +22,7 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
 
-_Note: The ui object is empty but included for consistency with other events._
+_Note: The `ui` object is empty but included for consistency with other events._
 
 ### `close( event, ui )`
 
@@ -35,7 +35,7 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
 
-_Note: The ui object is empty but included for consistency with other events._
+_Note: The `ui` object is empty but included for consistency with other events._
 
 ### `confirm( event, ui )`
 
@@ -48,7 +48,21 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
 
-_Note: The ui object is empty but included for consistency with other events._
+_Note: The `ui` object is empty but included for consistency with other events._
+
+### `create( event, ui )`
+
+_**Type**: `pinpadcreate`_
+
+Triggered when the pinpad is created.
+
+* `event`  
+Type: [Event](http://api.jquery.com/Types/#Event)
+* `ui`  
+Type: [Object](http://api.jquery.com/Types/#Object)
+    * options  
+    Type: [Object](http://api.jquery.com/Types/#Object)  
+    The options hash of this pinpad.
 
 ### `keypress( event, ui )`
 
@@ -75,4 +89,4 @@ Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
 
-_Note: The ui object is empty but included for consistency with other events._
+_Note: The `ui` object is empty but included for consistency with other events._
