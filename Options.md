@@ -118,21 +118,21 @@ Defines the layout of the pinpad. The layout is described by an array of strings
 
 ### `minLength`
 
-**Type**: [Integer](http://api.jquery.com/Types/#Integer)
+**Type**: [Integer](http://api.jquery.com/Types/#Integer)  
 **Default**: `0`
 
 The minimum number of characters the user must insert to enable the confirm command.
 
 ### `maxLength`
 
-**Type**: [Integer](http://api.jquery.com/Types/#Integer)
+**Type**: [Integer](http://api.jquery.com/Types/#Integer)  
 **Default**: `Number.POSITIVE_INFINITY`
 
 The maximum number of characters allowed by the pinpad input.
 
 ### `show`
 
-**Type**: [Boolean](http://api.jquery.com/Types/#Boolean) or [Number](http://api.jquery.com/Types/#Number) or [String](http://api.jquery.com/Types/#String) or [Object](http://api.jquery.com/Types/#Object)
+**Type**: [Boolean](http://api.jquery.com/Types/#Boolean) or [Number](http://api.jquery.com/Types/#Number) or [String](http://api.jquery.com/Types/#String) or [Object](http://api.jquery.com/Types/#Object)  
 **Default**: `true`
 
 If and how to animate the showing of the pinpad.
