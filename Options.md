@@ -16,7 +16,7 @@ Specify whether the confirm event is triggered when the pin pad input value leng
 
 **Type**: [Object](http://api.jquery.com/Types/#Object)  
 **Default**:  
-```json
+```
 {
     "ui-pinpad": "ui-corner-all"
 }
@@ -35,7 +35,7 @@ Specify whether the correct command of the pinpad widget must clear the input co
 
 **Type**: [Array](http://api.jquery.com/Types/#Array)  
 **Default**:  
-```json
+```
 [
     {
         position: 0,
@@ -72,7 +72,7 @@ Specify whether the pin pad input accept only digits. If set to `true`, the pin 
 
 **Type**: [Object](http://api.jquery.com/Types/#Object)  
 **Default**:  
-```json
+```
 {
     decPoint: ".",
     cancel: "Cancel",
@@ -101,7 +101,7 @@ If and how to animate the hiding of the pinpad.
 
 **Type**: [Array](http://api.jquery.com/Types/#Array)  
 **Default**:  
-```json
+```
 [
     "1 2 3",
     "4 5 6",
