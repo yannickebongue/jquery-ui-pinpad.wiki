@@ -6,6 +6,8 @@ Triggers a click on the cancel command button.
 
 * This method does not accept any arguments.
 
+***
+
 ### `clear()`
 
 _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://learn.jquery.com/jquery-ui/widget-factory/widget-method-invocation/))**_
@@ -13,6 +15,8 @@ _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://
 Clears the content of the pinpad input value.
 
 * This method does not accept any arguments.
+
+***
 
 ### `confirm()`
 
@@ -22,6 +26,8 @@ Triggers a click on the confirm command button.
 
 * This method does not accept any arguments.
 
+***
+
 ### `destroy()`
 
 _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://learn.jquery.com/jquery-ui/widget-factory/widget-method-invocation/))**_
@@ -29,6 +35,8 @@ _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://
 Removes the pinpad functionality completely. This will return the element back to its pre-init state.
 
 * This method does not accept any arguments.
+
+***
 
 ### `disable()`
 
@@ -38,6 +46,8 @@ Disables the pinpad.
 
 * This method does not accept any arguments.
 
+***
+
 ### `enable()`
 
 _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://learn.jquery.com/jquery-ui/widget-factory/widget-method-invocation/))**_
@@ -45,6 +55,8 @@ _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://
 Enables the pinpad.
 
 * This method does not accept any arguments.
+
+***
 
 ### `instance()`
 
@@ -55,6 +67,8 @@ Retrieves the pinpad's instance object. If the element does not have an associat
 Unlike other widget methods, `instance()` is safe to call on any element after the pinpad plugin has loaded.
 
 * This method does not accept any arguments.
+
+***
 
 ### `option( optionName )`
 
@@ -68,6 +82,8 @@ Gets the value currently associated with the specified `optionName`.
 Type: [String](http://api.jquery.com/Types/#String)  
 The name of the option to get.
 
+***
+
 ### `option()`
 
 _**Returns: [PlainObject](http://api.jquery.com/Types/#PlainObject)**_
@@ -75,6 +91,8 @@ _**Returns: [PlainObject](http://api.jquery.com/Types/#PlainObject)**_
 Gets an object containing key/value pairs representing the current pinpad options hash.
 
 * This method does not accept any arguments.
+
+***
 
 ### `option( optionName, value )`
 
@@ -91,6 +109,8 @@ The name of the option to set.
 Type: [Object](http://api.jquery.com/Types/#Object)  
 A value to set for the option.
 
+***
+
 ### `option( options )`
 
 Sets one or more options for the pinpad.
@@ -98,6 +118,8 @@ Sets one or more options for the pinpad.
 * `options`  
 Type: [Object](http://api.jquery.com/Types/#Object)  
 A map of option-value pairs to set.
+
+***
 
 ### `output()`
 
@@ -107,6 +129,8 @@ Returns a `jQuery` object containing the output element of the pinpad. The outpu
 
 * This method does not accept any arguments.
 
+***
+
 ### `refresh()`
 
 _**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://learn.jquery.com/jquery-ui/widget-factory/widget-method-invocation/))**_
@@ -115,6 +139,8 @@ Renderizes the pinpad with its actual state.
 
 * This method does not accept any arguments.
 
+***
+
 ### `value()`
 
 _**Returns: [String](http://api.jquery.com/Types/#String)**_
@@ -122,6 +148,8 @@ _**Returns: [String](http://api.jquery.com/Types/#String)**_
 Gets the current value of the pinpad.
 
 * This method does not accept any arguments.
+
+***
 
 ### `value( value )`
 
@@ -132,6 +160,8 @@ Sets the current value of the pinpad.
 * `value`  
 Type: [String](http://api.jquery.com/Types/#String)  
 The value to set.
+
+***
 
 ### `widget()`
 
