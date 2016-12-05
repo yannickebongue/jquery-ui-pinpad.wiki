@@ -68,7 +68,7 @@ Triggered when the pinpad is created.
 Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
-    * options  
+    * `options`  
     Type: [Object](http://api.jquery.com/Types/#Object)  
     The options hash of this pinpad.
 
@@ -84,7 +84,7 @@ Triggered when the pinpad is about to insert the value of a key.
 Type: [Event](http://api.jquery.com/Types/#Event)
 * `ui`  
 Type: [Object](http://api.jquery.com/Types/#Object)
-    * keyCode  
+    * `keyCode`  
     Type: [Number](http://api.jquery.com/Types/#Number)  
     The key code value of the pressed key.
 
