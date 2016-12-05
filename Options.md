@@ -22,7 +22,7 @@ Specify whether the confirm event is triggered when the pin pad input value leng
 }
 ```
 
-Specify additional classes to add to the widget's elements. Any of classes specified in the [Theming section](#theming) can be used as keys to override their value. To learn more about this option, check out the [learn article about the `classes` option](http://learn.jquery.com/jquery-ui/widget-factory/classes-option/).
+Specify additional classes to add to the widget's elements. Any of classes specified in the [Theming section](https://github.com/yannickebongue/jquery-ui-pinpad/wiki#theming) can be used as keys to override their value. To learn more about this option, check out the [learn article about the `classes` option](http://learn.jquery.com/jquery-ui/widget-factory/classes-option/).
 
 ### `clear`
 
