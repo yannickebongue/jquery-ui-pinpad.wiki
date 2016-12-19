@@ -6,7 +6,16 @@ Triggers a click on the cancel command button.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `cancel` method:
+
+```javascript
+$( ".selector" ).pinpad( "cancel" );
+```
+
+
+----------
+
 
 ### `clear()`
 
@@ -16,7 +25,16 @@ Clears the content of the pinpad input value.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `clear` method:
+
+```javascript
+$( ".selector" ).pinpad( "clear" );
+```
+
+
+----------
+
 
 ### `confirm()`
 
@@ -26,7 +44,16 @@ Triggers a click on the confirm command button.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `confirm` method:
+
+```javascript
+$( ".selector" ).pinpad( "confirm" );
+```
+
+
+----------
+
 
 ### `destroy()`
 
@@ -36,7 +63,16 @@ Removes the pinpad functionality completely. This will return the element back t
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `destroy` method:
+
+```javascript
+$( ".selector" ).pinpad( "destroy" );
+```
+
+
+----------
+
 
 ### `disable()`
 
@@ -46,7 +82,16 @@ Disables the pinpad.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `disable` method:
+
+```javascript
+$( ".selector" ).pinpad( "disable" );
+```
+
+
+----------
+
 
 ### `enable()`
 
@@ -56,7 +101,16 @@ Enables the pinpad.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `enable` method:
+
+```javascript
+$( ".selector" ).pinpad( "enable" );
+```
+
+
+----------
+
 
 ### `instance()`
 
@@ -68,7 +122,16 @@ Unlike other widget methods, `instance()` is safe to call on any element after t
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `instance` method:
+
+```javascript
+var instance = $( ".selector" ).pinpad( "instance" );
+```
+
+
+----------
+
 
 ### `option( optionName )`
 
@@ -82,7 +145,16 @@ Gets the value currently associated with the specified `optionName`.
 Type: [String](http://api.jquery.com/Types/#String)  
 The name of the option to get.
 
-***
+**Code examples**:  
+Invoke the method:
+
+```javascript
+var disabled = $( ".selector" ).pinpad( "option", "disabled" );
+```
+
+
+----------
+
 
 ### `option()`
 
@@ -92,7 +164,16 @@ Gets an object containing key/value pairs representing the current pinpad option
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the method:
+
+```javascript
+var options = $( ".selector" ).pinpad( "option" );
+```
+
+
+----------
+
 
 ### `option( optionName, value )`
 
@@ -109,9 +190,20 @@ The name of the option to set.
 Type: [Object](http://api.jquery.com/Types/#Object)  
 A value to set for the option.
 
-***
+**Code examples**:  
+Invoke the method:
+
+```javascript
+$( ".selector" ).pinpad( "option", "disabled", true );
+```
+
+
+----------
+
 
 ### `option( options )`
+
+_**Returns: [jQuery](http://api.jquery.com/Types/#jQuery) ([plugin only](http://learn.jquery.com/jquery-ui/widget-factory/widget-method-invocation/))**_
 
 Sets one or more options for the pinpad.
 
@@ -119,7 +211,16 @@ Sets one or more options for the pinpad.
 Type: [Object](http://api.jquery.com/Types/#Object)  
 A map of option-value pairs to set.
 
-***
+**Code examples**:  
+Invoke the method:
+
+```javascript
+$( ".selector" ).pinpad( "option", { disabled: true } );
+```
+
+
+----------
+
 
 ### `output()`
 
@@ -129,7 +230,16 @@ Returns a `jQuery` object containing the output element of the pinpad. The outpu
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `output` method:
+
+```javascript
+var output = $( ".selector" ).pinpad( "output" );
+```
+
+
+----------
+
 
 ### `refresh()`
 
@@ -139,7 +249,16 @@ Renderizes the pinpad with its actual state.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the `refresh` method:
+
+```javascript
+$( ".selector" ).pinpad( "refresh" );
+```
+
+
+----------
+
 
 ### `value()`
 
@@ -149,7 +268,16 @@ Gets the current value of the pinpad.
 
 * This method does not accept any arguments.
 
-***
+**Code examples**:  
+Invoke the method:
+
+```javascript
+var value = $( ".selector" ).pinpad( "value" );
+```
+
+
+----------
+
 
 ### `value( value )`
 
@@ -161,7 +289,16 @@ Sets the current value of the pinpad.
 Type: [String](http://api.jquery.com/Types/#String)  
 The value to set.
 
-***
+**Code examples**:  
+Invoke the method:
+
+```javascript
+$( ".selector" ).pinpad( "value", "10" );
+```
+
+
+----------
+
 
 ### `widget()`
 
@@ -171,3 +308,9 @@ Returns a `jQuery` object containing the element visually representing the pinpa
 
 * This method does not accept any arguments.
 
+**Code examples**:  
+Invoke the `widget` method:
+
+```javascript
+var widget = $( ".selector" ).pinpad( "widget" );
+```
