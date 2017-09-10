@@ -469,3 +469,33 @@ var show = $( ".selector" ).pinpad( "option", "show" );
 // Setter
 $( ".selector" ).pinpad( "option", "show", { effect: "blind", duration: 800 } );
 ```
+
+
+----------
+
+
+### `value`
+
+**Type**: [String](http://api.jquery.com/Types/#String)
+**Default**: `""`
+
+The last confirmed value of the pinpad.
+
+**Code examples**:  
+Initialize the pinpad with the `value` option specified:
+
+```javascript
+$( ".selector" ).pinpad( {
+    value: "10"
+} );
+```
+
+Get or set the `value` option, after initialization:
+
+```javascript
+// Getter
+var maxLength = $( ".selector" ).pinpad( "option", "value" );
+
+// Setter
+$( ".selector" ).pinpad( "option", "value", "10" );
+```
