@@ -12,6 +12,7 @@
         * [`minLength`](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Options#minlength)
         * [`maxLength`](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Options#maxlength)
         * [`show`](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Options#show)
+        * [`value`](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Options#value)
     * [Methods](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Methods)
         * [`cancel`](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Methods#cancel)
         * [`clear`](https://github.com/yannickebongue/jquery-ui-pinpad/wiki/Methods#clear)
